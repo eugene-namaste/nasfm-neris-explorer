@@ -1,0 +1,42 @@
+{
+  "portalUrl": "https://nasfm.maps.arcgis.com",
+  "clientId": "",
+  "title": "NASFM NERIS Analytic Explorer",
+  "webMapId": "676caafa880b436880bb5654efaabf56",
+  "heading": "NERIS Analytic Explorer",
+  "description": "Explore Michigan NERIS incidents across geography, operations, weather and human outcomes.",
+  "entryMessage": "Ask about incidents, locations, response performance and relationships between analytical dimensions. Verify AI answers against source data.",
+  "subtitle": "Michigan Operational Pilot \u00b7 AI beta \u00b7 Verify results",
+  "prompts": [
+    "How many unique incidents are in the Incident Flat layer?",
+    "What are the most common primary incident categories?",
+    "What is the difference between root and dispatch unit responses?",
+    "Compare median response times by primary incident category.",
+    "Compare average wind speed during structure fires and outside fires.",
+    "Map incidents where first-unit response times exceeded ten minutes, using dispatch records.",
+    "List the 10 most recent incidents within 15 miles of Dearborn, MI.",
+    "Summarize incidents by Senate District and primary subcategory."
+  ],
+  "featureServiceItemId": "7af0c3a094e94636a12a6b24ee545131",
+  "spatial": {
+    "itemId": "7af0c3a094e94636a12a6b24ee545131",
+    "layerId": 0,
+    "maxRecords": 10000,
+    "geocoder": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+    "fields": {
+      "id": "incident_id",
+      "accepted": "geocode_accepted",
+      "response": "dispatch_call_to_first_on_scene_sec",
+      "date": "dispatch_call_create",
+      "category": "primary_subcategory"
+    },
+    "boundaries": [
+      {
+        "id": "senate",
+        "url": "https://gisagocss.state.mi.us/arcgis/rest/services/OpenData/michigan_geographic_framework/MapServer/24",
+        "field": "NAME",
+        "vintage": "2021 (verify)"
+      }
+    ]
+  }
+}
