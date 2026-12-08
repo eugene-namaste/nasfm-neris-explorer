@@ -35,7 +35,7 @@
         "id": "senate",
         "url": "https://gisagocss.state.mi.us/arcgis/rest/services/OpenData/michigan_geographic_framework/MapServer/24",
         "field": "NAME",
-        "vintage": "2021 (verify)"
+        "vintage": "2021 MICRC plan (adopted 12/28/2021). Detroit-area districts were replaced by the court-approved Crane A1 plan for the 2026 election; this layer does not include those changes."
       }
     ]
   }
